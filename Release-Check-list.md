@@ -1,0 +1,25 @@
+# Check-list for a Konstructs Release
+
+## The server
+* Make a new milestone release
+* Make sure all relevant PR's and Issues are resolved.
+* Move the remaining to the new milestone.
+* The current milestone is no 100% completed.
+* Tag a new release with `sbt release`.
+
+## The client
+* Make a new milestone release
+* Make sure all relevant PR's and Issues are resolved.
+* Move the remaining to the new milestone.
+* The current milestone is no 100% completed.
+* Tag the new release with `git tag 5 && git push --tags`.
+
+## The webpage
+* Write a blog post with release notes, possible videos, images and thank you notes to contributors.
+* Update download links on the front page.
+* Update download links on the download page (do not forgot to link to a matching server version).
+* Update links on the roadmap to point to the current milestones.
+* Read the roadmap and see if everything is up-to-date.
+
+## Misc
+* Edit the release tab on GitHub with the relevant release notes for client and server.
