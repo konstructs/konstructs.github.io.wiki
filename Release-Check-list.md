@@ -22,6 +22,11 @@
 * Update links on the roadmap to point to the current milestones.
 * Read the roadmap and see if everything is up-to-date.
 
+## Plugins
+* Make a release of the official plugins that target the new server API:s
+* Upload the builds to bintray
+* Update the plugin list/download page.
+
 ## Ansible
 * Update `group_vars/prod.yml` to point to the new server build.
 * Possible update plugins manually on the server.
