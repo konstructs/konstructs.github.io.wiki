@@ -25,7 +25,7 @@
 ## Plugins
 * Make a release of the official plugins that target the new server API:s
 * Make sure that the packaged jar is built with Java 7.
-* Upload the builds to bintray
+* Upload the builds to GitHub
 * Update the plugin list/download page.
 
 ## Ansible
