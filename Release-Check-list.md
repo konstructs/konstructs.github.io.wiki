@@ -6,7 +6,7 @@
 * Move the remaining to the new milestone.
 * The current milestone is no 100% completed.
 * Tag a new release with `sbt release`.
-* Update the release on the github releases page and point to the milestone.
+* Update the release on the github releases page and point to the milestone and upload the JAR
 
 ## The client
 * Make a new milestone release
