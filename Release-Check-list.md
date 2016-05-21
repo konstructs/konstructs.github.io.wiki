@@ -21,6 +21,10 @@
 * Update links on the roadmap to point to the current milestones.
 * Read the roadmap and see if everything is up-to-date.
 
+## Ansible
+* Update `group_vars/prod.yml` to point to the new server build.
+* Possible update plugins manually on the server.
+
 ## Misc
 * Edit the release tab on GitHub with the relevant release notes for client and server.
 * Post a link in the relevant chat rooms in Gitter.
