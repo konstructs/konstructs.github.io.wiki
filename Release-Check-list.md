@@ -23,3 +23,4 @@
 
 ## Misc
 * Edit the release tab on GitHub with the relevant release notes for client and server.
+* Post a link in the relevant chat rooms in Gitter.
