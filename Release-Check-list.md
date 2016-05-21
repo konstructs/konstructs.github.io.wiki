@@ -24,6 +24,8 @@
 ## Ansible
 * Update `group_vars/prod.yml` to point to the new server build.
 * Possible update plugins manually on the server.
+* Run Ansible `ansible-playbook -i inventory.ini -u root site.yml`
+* Inspect the server logs and make sure everything works with `journalctl -u konstructs`
 
 ## Misc
 * Edit the release tab on GitHub with the relevant release notes for client and server.
