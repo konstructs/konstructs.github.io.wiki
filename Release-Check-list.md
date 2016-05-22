@@ -4,7 +4,7 @@
 * Make a new milestone release
 * Make sure all relevant PR's and Issues are resolved.
 * Move the remaining to the new milestone.
-* The current milestone is no 100% completed.
+* The current milestone is now 100% completed.
 * Tag a new release with `sbt release`.
 * Update the release on the github releases page and point to the milestone and upload the JAR
 
