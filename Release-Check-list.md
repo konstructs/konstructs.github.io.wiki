@@ -7,6 +7,7 @@
 * The current milestone is now 100% completed.
 * Tag a new release with `sbt release`.
 * Update the release on the github releases page and point to the milestone and upload the JAR
+* Close the milestone
 
 ## The client
 * Make a new milestone release
@@ -14,6 +15,7 @@
 * Move the remaining to the new milestone.
 * The current milestone is now 100% completed.
 * Tag the new release with `git tag 5 && git push --tags`.
+* Close the milestone
 
 ## The webpage
 * Write a blog post with release notes, possible videos, images and thank you notes to contributors.
