@@ -6,7 +6,6 @@
 * Move the remaining to the new milestone.
 * The current milestone is now 100% completed.
 * Tag a new release with `sbt release`.
-* Update the release on the github releases page and point to the milestone and upload the JAR
 * Close the milestone
 
 ## The client
@@ -19,15 +18,10 @@
 
 ## The webpage
 * Write a blog post with release notes, possible videos, images and thank you notes to contributors.
-* Update download links on the front page.
-* Update download links on the download page (do not forgot to link to a matching server version).
-* Update links on the roadmap to point to the current milestones.
+* Update variables in `Makefile` and do a `make version`
 * Read the roadmap and see if everything is up-to-date.
 
 ## Plugins
-* Make a release of the official plugins that target the new server API:s
-* Make sure that the packaged jar is built with Java 7.
-* Upload the builds to GitHub
 * Update the plugin list/download page.
 
 ## Ansible
